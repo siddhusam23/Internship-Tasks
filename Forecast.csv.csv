@@ -1,0 +1,36 @@
+date,service,model,forecast
+2024-09-30,Light Rail,SARIMA,2349.69
+2024-09-30,Local Route,XGBoost,365.27
+2024-09-30,Peak Service,Baseline,0
+2024-09-30,Rapid Route,SARIMA,3750.28
+2024-09-30,School,Baseline,10
+2024-10-01,Light Rail,SARIMA,2386.91
+2024-10-01,Local Route,XGBoost,1616.11
+2024-10-01,Peak Service,Baseline,0
+2024-10-01,Rapid Route,SARIMA,4203.64
+2024-10-01,School,Baseline,3
+2024-10-02,Light Rail,SARIMA,2326.4
+2024-10-02,Local Route,XGBoost,1660.59
+2024-10-02,Peak Service,Baseline,1
+2024-10-02,Rapid Route,SARIMA,3822.17
+2024-10-02,School,Baseline,8
+2024-10-03,Light Rail,SARIMA,1998.24
+2024-10-03,Local Route,XGBoost,2067.98
+2024-10-03,Peak Service,Baseline,0
+2024-10-03,Rapid Route,SARIMA,3457.6
+2024-10-03,School,Baseline,2
+2024-10-04,Light Rail,SARIMA,1113.8
+2024-10-04,Local Route,XGBoost,2649.19
+2024-10-04,Peak Service,Baseline,0
+2024-10-04,Rapid Route,SARIMA,1211.02
+2024-10-04,School,Baseline,0
+2024-10-05,Light Rail,SARIMA,0
+2024-10-05,Local Route,XGBoost,2061.85
+2024-10-05,Peak Service,Baseline,0
+2024-10-05,Rapid Route,SARIMA,0
+2024-10-05,School,Baseline,0
+2024-10-06,Light Rail,SARIMA,0
+2024-10-06,Local Route,XGBoost,1982.45
+2024-10-06,Peak Service,Baseline,0
+2024-10-06,Rapid Route,SARIMA,0
+2024-10-06,School,Baseline,0

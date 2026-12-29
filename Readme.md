@@ -356,6 +356,13 @@ The notebook creates two forecast outputs:
 
 Use `forecast_df` when the objective is to forecast using the best-performing model for each individual service.
 
+## Sources and Tools
+
+- W3Schools
+- GitHub repos
+- Google Gemini AI
+- ChatGPT
+
 ---
 
 **Project focus:** Time-series forecasting | Public Transport Analytics | Machine Learning | Demand Prediction
